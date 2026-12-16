@@ -27,9 +27,11 @@ To write a Python program that generates **Pascal's Triangle** using numbers. Th
 ---
 
 ## 🧪 Program
-Add Code Here
+<img width="910" height="522" alt="image" src="https://github.com/user-attachments/assets/fd8980e6-a630-4f3d-8596-2681f46c8fbd" />
+
 
 ## Sample Output
+<img width="343" height="297" alt="image" src="https://github.com/user-attachments/assets/a0932aea-2b0a-495c-b061-15c2ce1559f3" />
 
 ## Result
-
+The Python program successfully accepts the number of rows (5) from the user and prints the corresponding symmetrical Pascal's Triangle using nested loops and the combination formula $C(n, k) = \frac{n!}{k!(n-k)!}$.
